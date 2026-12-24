@@ -1,0 +1,5 @@
+Premiere Subs uses and ships these free programs:
+FreeType (FTL) https://freetype.org   HarfBuzz (MIT) https://harfbuzz.github.io   zlib   Roboto font (Apache 2.0 / OFL) https://fonts.google.com/specimen/Roboto
+Python (PSF) https://www.python.org   python-build-standalone (MPL 2.0)   Pillow, NumPy, certifi, PyYAML
+FFmpeg (GPL) https://ffmpeg.org, unchanged builds from https://github.com/imageio/imageio-binaries   uv (MIT / Apache 2.0) https://github.com/astral-sh/uv
+Downloaded only with speech recognition: Whisper, faster-whisper / mlx-whisper, PyTorch, torchaudio, Transformers, WavLM
